@@ -1,0 +1,9 @@
+{
+  "booking_id": "BKG-003",
+  "name": "Sara Ahmed",
+  "phone": "+92-302-3334455",
+  "service": "Event decoration",
+  "preferred_date": "2027-01-12",
+  "guests": 4,
+  "notes": "Theme: simple and elegant."
+}

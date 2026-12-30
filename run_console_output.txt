@@ -1,0 +1,11 @@
+ACCEPTED booking_001.json -> booking_001_summary.json
+ACCEPTED booking_002.json -> booking_002_summary.json
+ACCEPTED booking_003.json -> booking_003_summary.json
+REJECTED booking_004.json: Missing required field: service
+REJECTED booking_005.json: Field 'guests' must be an integer.
+
+Payloads processed: 5
+Accepted: 3
+Rejected: 2
+Mode: local mock files only; nothing was sent.
+

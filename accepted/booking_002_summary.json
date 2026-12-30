@@ -1,0 +1,18 @@
+{
+  "booking_id": "BKG-002",
+  "customer": {
+    "name": "Hamza Ali",
+    "phone": "+92-301-2223344"
+  },
+  "booking": {
+    "service": "Photography session",
+    "preferred_date": "2027-01-08",
+    "guests": 2,
+    "notes": "Outdoor session preferred."
+  },
+  "workflow": {
+    "status": "Pending human review",
+    "next_step_draft": "Prepare a confirmation message or calendar entry after a person checks the details.",
+    "sent": false
+  }
+}

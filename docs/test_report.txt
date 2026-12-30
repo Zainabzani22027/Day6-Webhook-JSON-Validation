@@ -1,0 +1,8 @@
+VALIDATION TEST REPORT
+- 5 JSON payload files found: PASS
+- 3 valid payloads accepted: PASS
+- Missing required service field rejected: PASS
+- guests value "two" rejected as wrong type: PASS
+- Each rejected payload has its own reason text file: PASS
+- Accepted records are structured JSON and marked Pending human review: PASS
+- No network calls or auto-send behavior: PASS

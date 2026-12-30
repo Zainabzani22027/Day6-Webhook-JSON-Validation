@@ -1,0 +1,14 @@
+flowchart LR
+    A["Booking Form\nFields: name, phone, service, date, guests, notes"]
+    B["Webhook\nReceives JSON payload"]
+    C["Validation\nChecks required fields, types, date"]
+    D["Accepted\nClean summary JSON"]
+    E["Rejected\nOriginal JSON + reason TXT"]
+    F["Human Review\nPerson checks details before next step"]
+
+    A -->|"Form values encoded as JSON"| B
+    B -->|"Incoming JSON object"| C
+    C -->|"Valid fields and normalized booking data"| D
+    C -->|"Invalid JSON/data + validation errors"| E
+    D -->|"Draft booking summary; not sent"| F
+    E -->|"Rejected record and reason for correction"| F

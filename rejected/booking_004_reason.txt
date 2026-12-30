@@ -1,0 +1,3 @@
+Rejected payload: booking_004.json
+
+- Missing required field: service

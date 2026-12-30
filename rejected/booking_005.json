@@ -1,0 +1,9 @@
+{
+  "booking_id": "BKG-005",
+  "name": "Mina Shah",
+  "phone": "+92-304-5556677",
+  "service": "Birthday planning",
+  "preferred_date": "2027-01-18",
+  "guests": "two",
+  "notes": "Guests has the wrong data type intentionally."
+}

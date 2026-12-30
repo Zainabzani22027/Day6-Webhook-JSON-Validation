@@ -1,0 +1,9 @@
+{
+  "booking_id": "BKG-002",
+  "name": "Hamza Ali",
+  "phone": "+92-301-2223344",
+  "service": "Photography session",
+  "preferred_date": "2027-01-08",
+  "guests": 2,
+  "notes": "Outdoor session preferred."
+}

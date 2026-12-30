@@ -1,0 +1,18 @@
+{
+  "booking_id": "BKG-001",
+  "customer": {
+    "name": "Ayesha Khan",
+    "phone": "+92-300-1112233"
+  },
+  "booking": {
+    "service": "Hair consultation",
+    "preferred_date": "2027-01-05",
+    "guests": 1,
+    "notes": "Please confirm morning availability."
+  },
+  "workflow": {
+    "status": "Pending human review",
+    "next_step_draft": "Prepare a confirmation message or calendar entry after a person checks the details.",
+    "sent": false
+  }
+}

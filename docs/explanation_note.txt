@@ -1,0 +1,38 @@
+DAY 6 — WEBHOOK PAYLOAD VALIDATION
+Project: Fictional Booking Form (local mock files only)
+
+PURPOSE
+This project demonstrates how a booking form's structured JSON data can be checked before a later automation uses it. It does not connect to a real website, account, API, calendar, or messaging service.
+
+WHAT IS AN API?
+An API is a defined way for two software programs to exchange information. For example, a booking website could use an API to pass booking details to another program in a predictable format.
+
+WHAT IS A WEBHOOK?
+A webhook is an automatic notification sent by one system to another when an event happens. It commonly carries data in a format such as JSON. In this local exercise, the files in the payloads folder imitate the JSON that a booking form might send to a webhook. No real webhook is running.
+
+WHY VALIDATE FIRST?
+Incoming data can be incomplete, mistyped, or contain a date that does not make sense. If an automation acts on that data without checking it, it could create an incorrect booking or prepare a message with missing information. Validation checks the required fields and types first, and sends questionable records to a person for review.
+
+EXAMPLE FROM THESE FILES
+booking_001.json includes a name, phone number, service, future preferred date, and an integer guest count, so it is accepted and transformed into a clean summary JSON file. booking_004.json is rejected because the service field is missing. booking_005.json is rejected because guests is the text "two", not an integer.
+
+HOW TO RUN
+1. Extract the ZIP.
+2. Open the Day6_Webhook_JSON_Validation folder in VS Code.
+3. Open Terminal > New Terminal in that folder.
+4. Run: python validate_payloads.py
+   On Windows, you can also use: py validate_payloads.py
+5. Inspect accepted/, rejected/, and run_report.txt.
+
+OUTPUTS
+- accepted/: one clean *_summary.json record per valid payload.
+- rejected/: original rejected payload plus a separate *_reason.txt for each rejection.
+- run_report.txt: totals for the run.
+
+NON-GOALS / SAFETY
+- No real accounts, API keys, external packages, network requests, or live services.
+- No messages are sent and no calendar entries are created.
+- Accepted records remain marked "Pending human review" and "sent": false.
+
+KNOWN LIMITATION
+The phone-number check is intentionally basic: it checks that the value is a non-empty string, not whether the number is active or belongs to a real person. All sample names and contact details are fictional.

@@ -1,0 +1,3 @@
+Rejected payload: booking_005.json
+
+- Field 'guests' must be an integer.

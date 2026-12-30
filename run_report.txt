@@ -1,0 +1,4 @@
+Payloads processed: 5
+Accepted: 3
+Rejected: 2
+Mode: local mock files only; nothing was sent.
